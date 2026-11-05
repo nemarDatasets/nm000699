@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Abigail Fiske": {
+      "orcid": "0000-0003-2765-4752"
+    },
+    "Alicia Mortimer": {},
+    "Liam H Collins-Jones": {},
+    "Carina de Klerk": {},
+    "Sylvia Ulieta Gattas": {},
+    "Henrik Dvergsdal": {},
+    "Gaia Scerif": {},
+    "Karla Holmboe": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.dcn.2025.101557",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000699",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000699",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "173 MB (62 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset examining the development of inhibitory control from infancy to early childhood. It builds on earlier work identifying the neural correlates of response inhibition in 10-month-old infants. This copy contains 61 continuous-wave fNIRS recordings (780 and 850 nm) converted to BIDS-NIRS in SNIRF format, with block-onset events.",
+  "methods_description": "Continuous-wave fNIRS recordings at two wavelengths (780 and 850 nm) were acquired with Homer .nirs files as the source format. They were converted to SNIRF 1.1 with a flat 2-D probe layout, and no filtering or resampling was applied. Events mark block onsets for three conditions.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "inhibitory control"
+    },
+    {
+      "term": "infancy"
+    },
+    {
+      "term": "early childhood"
+    },
+    {
+      "term": "longitudinal study"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "Child Development",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002657"
+    }
+  ],
+  "source_hash": "77d67455646f8cef5e50f8228f15bf2b0353e62fb06c9a72c6285e8e2464478c"
+}
