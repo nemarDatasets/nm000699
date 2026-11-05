@@ -1,0 +1,46 @@
+{
+ "id": "osf_n7zyx",
+ "cid": "osf:n7zyx",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1831,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1281,
+   "warning:JSON_KEY_RECOMMENDED": 550
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 61,
+  "ok": 61,
+  "data_exact": 61,
+  "n_times_ok": 61,
+  "time_equal": 61,
+  "mne_ok": 61
+ },
+ "events": {
+  "expected": 1080,
+  "tsv": 1080,
+  "src_stim_rows": 1080,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [
+  "task label unknown"
+ ],
+ "privacy": {
+  "n_files": 372,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 16
+ },
+ "files": 372,
+ "bytes": 182132689,
+ "subjects": 61,
+ "hours": 6.212,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

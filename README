@@ -1,4 +1,4 @@
-# Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study
+# Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -49,3 +49,10 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 - 1080 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Condition labels found by the census: blockStart_48mn_bv; blockStart_48mn_ct; blockStart_48mn_ex.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_n7zyx/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- sourcedata/paper/10.1016_j.dcn.2025.101557.pdf: open-access PDF of the paper (CC-BY).
