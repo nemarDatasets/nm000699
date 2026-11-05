@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)",
+  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) recordings of inhibitory control in children followed from infancy to early childhood. The release builds on earlier work identifying the neural correlates of response inhibition in 10-month-old infants. This copy contains 61 continuous-wave recordings (780 and 850 nm) converted to BIDS-NIRS (SNIRF format), with block-start events.",
+  "methods_description": "Continuous-wave fNIRS recordings at 780 and 850 nm were acquired with a 2-D probe layout and stored as Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling or rescaling. Events come from the Homer stimulus onsets.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Abigail Fiske": {
       "orcid": "0000-0003-2765-4752"
@@ -13,41 +18,6 @@
     "Gaia Scerif": {},
     "Karla Holmboe": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1016/j.dcn.2025.101557",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000699",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000699",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "173 MB (62 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset examining the development of inhibitory control from infancy to early childhood. It builds on earlier work identifying the neural correlates of response inhibition in 10-month-old infants. This copy contains 61 continuous-wave fNIRS recordings (780 and 850 nm) converted to BIDS-NIRS in SNIRF format, with block-onset events.",
-  "methods_description": "Continuous-wave fNIRS recordings at two wavelengths (780 and 850 nm) were acquired with Homer .nirs files as the source format. They were converted to SNIRF 1.1 with a flat 2-D probe layout, and no filtering or resampling was applied. Events mark block onsets for three conditions.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -68,10 +38,51 @@
       "term": "response inhibition"
     },
     {
-      "term": "Child Development",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002657"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
-  "source_hash": "77d67455646f8cef5e50f8228f15bf2b0353e62fb06c9a72c6285e8e2464478c"
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.dcn.2025.101557",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000699",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000699",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "180 MB (217 files)"
+  ],
+  "formats": [
+    ".JPG",
+    ".docx",
+    ".json",
+    ".m",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".sps",
+    ".tsv",
+    ".txt",
+    ".xlsx"
+  ],
+  "source_hash": "76d241c7f3f4086fea151b644a95bf5c4a47d43e227e48cf4f6ecdad292009a1"
 }
