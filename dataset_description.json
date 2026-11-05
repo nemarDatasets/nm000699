@@ -1,0 +1,34 @@
+{
+  "Name": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Abigail Fiske",
+    "Alicia Mortimer",
+    "Liam H Collins-Jones",
+    "Carina de Klerk",
+    "Sylvia Ulieta Gattas",
+    "Henrik Dvergsdal",
+    "Gaia Scerif",
+    "Karla Holmboe"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/n7zyx",
+    "https://doi.org/10.1016/j.dcn.2025.101557"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "4efc8a880f",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/n7zyx"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.dcn.2025.101557)."
+}
