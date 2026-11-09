@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)",
-  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) recordings of inhibitory control in children followed from infancy to early childhood. The release builds on earlier work identifying the neural correlates of response inhibition in 10-month-old infants. This copy contains 61 continuous-wave recordings (780 and 850 nm) converted to BIDS-NIRS (SNIRF format), with block-start events.",
-  "methods_description": "Continuous-wave fNIRS recordings at 780 and 850 nm were acquired with a 2-D probe layout and stored as Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling or rescaling. Events come from the Homer stimulus onsets.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 61 children at 3.5 years of age performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control/experimental response-inhibition task. The study extends earlier infant work (10-month-olds) to examine the development of inhibitory control from infancy to early childhood. Data were acquired with a Gowerlabs NTS system (780/850 nm, 46 channels over prefrontal and intraparietal regions) and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 780 and 850 nm wavelengths. 16 sources and 16 detectors formed 46 channels over bilateral prefrontal cortex and intraparietal sulcus regions, held in an fNIRS cap. Children performed the blocked ECITT touchscreen task. Original Homer .nirs files were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,16 +26,18 @@
       "term": "inhibitory control"
     },
     {
-      "term": "infancy"
+      "term": "response inhibition"
     },
     {
-      "term": "early childhood"
+      "term": "child development"
     },
     {
       "term": "longitudinal study"
     },
     {
-      "term": "response inhibition"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -84,5 +86,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "76d241c7f3f4086fea151b644a95bf5c4a47d43e227e48cf4f6ecdad292009a1"
+  "source_hash": "7eb76c6350842eff631f134549c2e1e2b09c3ace0b98c15b014f7c34b886c036"
 }
