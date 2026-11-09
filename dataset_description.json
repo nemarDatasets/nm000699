@@ -30,5 +30,8 @@
       "URL": "https://osf.io/n7zyx"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.dcn.2025.101557)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.dcn.2025.101557).",
+  "EthicsApprovals": [
+    "(University of Oxford Central University Research Ethics Committee: R57972/RE010)"
+  ]
 }
