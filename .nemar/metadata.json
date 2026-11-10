@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of 61 children at 3.5 years of age performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control/experimental response-inhibition task. The study extends earlier infant work (10-month-olds) to examine the development of inhibitory control from infancy to early childhood. Data were acquired with a Gowerlabs NTS system (780/850 nm, 46 channels over prefrontal and intraparietal regions) and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 780 and 850 nm wavelengths. 16 sources and 16 detectors formed 46 channels over bilateral prefrontal cortex and intraparietal sulcus regions, held in an fNIRS cap. Children performed the blocked ECITT touchscreen task. Original Homer .nirs files were converted to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 children at about 3.5 years of age performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control versus experimental response-inhibition paradigm. Data were acquired with a Gowerlabs NTS system (780/850 nm, 10 Hz) using 46 channels over prefrontal and intraparietal regions. The dataset is part of a longitudinal study of inhibitory control development from infancy to early childhood and is provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Gowerlabs NTS system (780 and 850 nm, 10 Hz) with 16 sources and 16 detectors forming 46 channels over bilateral prefrontal cortex and intraparietal sulcus, using a cap. Children completed a blocked touchscreen inhibition task (ECITT) with control and experimental blocks. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "response inhibition"
     },
     {
-      "term": "child development"
+      "term": "early childhood"
     },
     {
       "term": "longitudinal study"
@@ -86,5 +86,11 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "7eb76c6350842eff631f134549c2e1e2b09c3ace0b98c15b014f7c34b886c036"
+  "funding_references": [
+    {
+      "funder_name": "UK Research and Innovation Medical Research Council",
+      "award_number": "MR/N008626/2"
+    }
+  ],
+  "source_hash": "8c618d690a538282bf53cd50862be2e3c287abfaddbf23dc972a3ddac2f7ed91"
 }
