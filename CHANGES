@@ -1,3 +1,8 @@
+1.0.5
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - derivatives/fnirs-montage/: fNIRS montage derivative added (129 text file(s), checked against its MANIFEST.sha256 and the montage QA).
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
 1.0.4
   - Removed sourcedata/subject_map.tsv (a copy of the private conversion subject map).
 

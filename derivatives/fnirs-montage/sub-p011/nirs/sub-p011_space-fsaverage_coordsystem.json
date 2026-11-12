@@ -1,0 +1,28 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T5: heuristic: 2D layout placed at the anchors the paper states (T5 anchored, paper anchors; geomd0_v41): x/y of constant-z 3D positions, physical scale: 1 mm of layout = 1 mm of arc (LengthUnit mm); groups: the 3 connected components of the measured channels; 5 optodes (S1-S2, D1-D3) with D2 at anchor P1, layout +y along the meridian towards the nasion; 5 optodes (S3-S4, D4-D6) with D5 at anchor P2, layout +y along the meridian towards the nasion; 22 optodes (S5-S16, D7-D16) with S16 at anchor Fpz, layout +y along the meridian towards the nasion; exponential map of the scalp at each anchor (1 mm of layout = 1 mm along the scalp, +x to the right of +y), projected onto the fsaverage scalp; evidence audit317/paper_montage_1111/evidence/nm000699.json E1 (\"Optodes with crosses on are anchored onto 10-5 positions.\"); the figure crosses three optodes: the source at Fpz (top centre of the frontal array) and the detectors at P1 and P2 (the posterior-medial optode of the left and of the right parietal cluster); the paper's numbering is matched to the deposit's by count only, so these are the deposit's S16 (0, 124.7), D2 (-25, 0) and D5 (25, 0), identified by the shape of the layout",
+  "ProvenanceTier": "T5",
+  "Heuristic": true,
+  "MontageID": "m29a4b889ba9d750d",
+  "MontageChannels": "montages/m29a4b889ba9d750d_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-p011/nirs/sub-p011_optodes.tsv",
+  "SourceCoordsystemFile": "sub-p011/nirs/sub-p011_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-p004/nirs/sub-p004_task-unknown_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": null,
+  "TransformNote": "no single affine (2D layout mapped onto the scalp, or template positions)",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 24.955,
+    "median_mm": 25.014,
+    "frac_short": 0.0435
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit mm",
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v42"
+}
