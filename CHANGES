@@ -1,3 +1,6 @@
+1.0.4
+  - Removed sourcedata/subject_map.tsv (a copy of the private conversion subject map).
+
 1.0.3
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.dcn.2025.101557).
