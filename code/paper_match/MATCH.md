@@ -2,7 +2,7 @@
 
 - Paper: Abigail Fiske (first author) (2025). Inhibitory control development from infancy to early childhood: A longitudinal fNIRS study. Developmental Cognitive Neuroscience. https://doi.org/10.1016/j.dcn.2025.101557
 - Association: confirmed (data statement: OSF n7zyx project of the OEEF response-inhibition studies, holding the supplementary materials of this paper / deposit ReferencesAndLinks https: [...]; N: 127 3½-year-olds recruited, 100 contributed fNIRS data, 61 valid fNIRS datasets at 3½ years / deposit 61 sub-* folders, 61 snirf; task: Early Childhood Inhibitory Touchscreen Task (ECITT), blocked control/experimental / deposit TaskName unknown; device: Gowerlabs NTS, 780/850 nm, 32 optodes forming 46 channels over PFC and intraparietal sulcus / deposit atlas Gowerlabs NTS; 10 Hz; 16 sources, 16 detecto [...]; authors: Abigail Fiske (first author), Holmboe lab, Oxford / deposit Authors: Fiske, Mortimer, Collins-Jones, de Klerk, Gattas, Dvergsdal, Scerif, Holmboe).
-- Match made by the facts lane against commit f833ed2c509662f32d4dd5ad1193af8071299c3e; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit f833ed2c5096 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
