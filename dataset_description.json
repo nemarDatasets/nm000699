@@ -1,5 +1,5 @@
 {
-  "Name": "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)",
+  "Name": "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -21,7 +21,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000699/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
