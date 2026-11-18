@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 preschool children (about 3.5 years old) performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control versus experimental response-inhibition paradigm. Data were acquired with a Gowerlabs NTS system (780/850 nm, 10 Hz) with 46 channels over prefrontal and intraparietal regions. The dataset supports the study of the development of inhibitory control from infancy to early childhood and is a BIDS-NIRS (SNIRF) conversion of an OSF release.",
-  "methods_description": "fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 780 and 850 nm wavelengths. The cap held 32 optodes forming 46 channels over bilateral prefrontal cortex and intraparietal sulcus, with two short-separation channels. Children completed a blocked touchscreen inhibition task (ECITT) with control and experimental blocks.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 preschool children (about 3.5 years old) performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control/experimental response-inhibition paradigm. Data were acquired with a Gowerlabs NTS system (780/850 nm, 46 channels over prefrontal and intraparietal regions). The dataset extends earlier work on the neural correlates of response inhibition in 10-month-old infants and supports a longitudinal study of inhibitory control development.",
+  "methods_description": "fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 32 optodes forming 46 channels (plus 2 short-separation channels) over bilateral prefrontal cortex and intraparietal sulcus, in an fNIRS cap with 25 mm source-detector separation. Children performed a blocked touchscreen inhibition task (ECITT). Original Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "child development"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "605b279008d6168b9e7d6a2aa9e92bacb086dc6be3fa4668c127b0b6f60a6767"
+  "source_hash": "394cad63f038a57a9f605b5d7f9c0db8b7755e75cd613fd28d27b3acb7e71bbb"
 }
