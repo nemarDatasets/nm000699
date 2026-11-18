@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 preschool children (about 3.5 years old) performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control/experimental response-inhibition paradigm. The 61 children with valid fNIRS data are included in this release; the associated study reports 100 children who contributed fNIRS data. Data were acquired with a Gowerlabs NTS system (780/850 nm, 10 Hz, 46 channels) over prefrontal and intraparietal regions. The dataset supports study of the development of neural correlates of inhibitory control from infancy to early childhood and is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Gowerlabs NTS system (780 and 850 nm, 10 Hz) using 32 optodes forming 46 channels over bilateral prefrontal cortex and intraparietal sulcus regions, plus short-separation channels, mounted in an fNIRS cap. Children completed a touchscreen inhibition task (ECITT) with blocked control and experimental conditions. Original Homer .nirs files were converted to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 preschool children (about 3.5 years old) performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control versus experimental response-inhibition paradigm. Data were acquired with a Gowerlabs NTS system (780/850 nm) with channels over prefrontal cortex and intraparietal sulcus. The dataset supports a longitudinal study of inhibitory control development from infancy to early childhood and is distributed in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 780 and 850 nm wavelengths. 16 sources and 16 detectors formed 46 channels over bilateral prefrontal cortex and intraparietal sulcus, with short-separation channels. Children completed a blocked touchscreen inhibition task (ECITT). Original Homer .nirs files were converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,20 +35,14 @@
       "term": "touchscreen task"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Child, Preschool",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Inhibition, Psychological",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -98,5 +92,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "146eeaac9b01b6487c1327e87785780f4b21d9aa659ea82813677c384ce130bb"
+  "source_hash": "2ecbc0778498af7a31c0748c2760bcb561ee7c13d6dbf7b1c8dc485f21e50678"
 }
