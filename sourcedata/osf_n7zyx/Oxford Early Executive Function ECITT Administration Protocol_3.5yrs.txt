@@ -1,0 +1,49 @@
+
+Oxford Early Executive Function Study – 3½ year testing protocol 
+Early Childhood Inhibitory Touchscreen Task (ECITT)
+Session One
+Administration notes: 
+Hold the tablet at 45 degrees. Move the screen back very slightly during cartoon so they don’t accidentally/impulsively touch before the next trial. If child is very eager / “grabby”, place the iPad gently on top of their hand as you bring screen back (to prevent a premature touch). Have screen back in front of them by the time next trial starts (this is essential for getting accurate RTs and for retaining valid trials).  
+ 
+Procedure: 
+Demo trial x 1: (while pointing to the smiley) “Look what happens when I touch the happy face”. 
+ 
+Practice trial x 1: “Can you touch the happy face?” (If child is very reluctant to touch, add 1 or 2 practice trials after the first one). 
+ 
+Test trials (x32): As soon as blue buttons appear on the first test trial, clearly cue (point to) the correct location with finger and say, “Can you touch the happy face?”, making sure that child attends. No further cueing on subsequent trials.  
+Instruction can be repeated as needed.  
+If perseveration is very strong on a specific trial (i.e., for 30+ sec) and the child starts disengaging from the task because of it, cue the correct response to keep them interested. If still no touch after 5 sec, show them. 
+ 
+Repeat x32 trials as soon as the last trial ends (try to keep an eye on trial numbers on the phone so that you can seamlessly start a new block (pressing ‘x32’) without the child noticing a delay.
+ 
+Tip: Children can sometimes be very interested in the fact that the blank button doesn’t work and sometimes when they are frustrated, they resort to consistently touching ‘the wrong’ button. Try to give as little attention to persistent touches on the blank button and instead emphasise the fun reward when the correct button is pressed. Children are eminently sensitive to experimenter frustration and will sometimes produce non-compliant responses to get a reaction – so it is best not to give this type of behaviour any attention or reaction. In cases where the child gets completely stuck on or obsessed with the blank button not working, neutrally acknowledge it by saying something like “that one doesn’t work, let’s find the one with the happy face”. 
+
+Session 2 (with fNIRS)
+Administer the ECITT following the same protocol as for Session 1 – but note that there is no practice or demo trial in the blocked version of the ECITT (designed for use with fNIRS). However, the first trial is still cued, as in Session 1. 
+
+Talking is kept to a minimum during the fNIRS sessions, but verbal encouragement should be given to the child when needed.
+
+Put cap on the child and drape fibres over parent’s shoulder. Start auto-levels. Make sure that fibres are ‘combed back’ on the child’s head so not falling over their face/easy to pull. 
+Using lab iPhone, take photos (straight on) from front and both sides to record cap positioning. 
+Start recording and run ECITT fNIRS. 
+Sequence:  Baseline – Control – Baseline – Experimental – Baseline (start and end with baseline). Use same prepotent side as in behavioural version above.
+
+Notes on administering task: 
+ 
+Baselines: 
+
+Ensure talking is kept to a minimum, especially during baselines.  
+Baselines are an important part of data analysis. During the baselines, children need to be watching the screen for at least 60% of the duration for the baselines to be included in the data. Please re-orient their attention to the screen if they start looking elsewhere (click your fingers, tap on the screen, call their name, say “look”). 
+
+ 
+Trials: 
+As with behavioural version, pull iPad away briefly in between each trial (during animation) to avoid impulsive responses.  Try to avoid labelling the cartoons (e.g., “apple”). 
+ 
+Sequence: 
+Baseline – Control – Baseline – Experimental – Baseline (start and end with baseline). Use same prepotent side as in behavioural version above. 
+ 
+Run task for a minimum of 4 blocks of each both control and experimental (a bare minimum of 3 blocks of each is acceptable but we will aim for four in most cases). Stop the game when the child becomes bored/fussy, and responses start to slow down. If a block is too long in duration, or the child is excessively crying/wriggling/struggling, then the data will likely be too noisy to use. If the block is taking longer than 1 minute, this is likely going to be invalid. 
+If still happy to play, keep going for a maximum of 5 blocks per condition. 
+ 
+Please ensure the child watches the last baseline before finishing the task, if possible. So always finish the task on a baseline where you can.
+

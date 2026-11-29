@@ -1,3 +1,10 @@
+1.0.13 2026-11-29
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_n7zyx/ECITT Stimuli/Graphics/Buttons/ (17: button_btm.png, button_btm_happy.png, button_ctr.png, button_ctr_happy.png, ...); sourcedata/osf_n7zyx/ECITT Stimuli/Graphics/Frames/ (117: apple-06.png, apple-07.png, apple-08.png, apple-09.png, ...); sourcedata/osf_n7zyx/ECITT Stimuli/Graphics/Icons/ (1: icon_196x196.png); sourcedata/osf_n7zyx/ECITT Stimuli/Graphics/Images/ (1: image_house.png); sourcedata/osf_n7zyx/ECITT Stimuli/Graphics/Sprites/ (15: bfly-01.png, bfly-02.png, bfly-03.png, bfly-04.png, ...); sourcedata/osf_n7zyx/ (4: FlowChartDiagram.pdf, InterpretingEffectSizeValues_Table2_MaherMarkeyEbert-May_2013.JPG, Oxford Early Executive Function ECITT Administration Protocol_3.5yrs.docx, ProbeConfiguration.png); sourcedata/paper/ (1: 10.1016_j.dcn.2025.101557.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - sourcedata/osf_n7zyx/Oxford Early Executive Function ECITT Administration Protocol_3.5yrs.txt: plain-text copy of the removed upstream document of the same name (text only).
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-29
   - 2026-11-21: Name set to "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study" (it was "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)"); this is the Name of the first upload.
   - 2026-11-21: Privacy correction: identifying values masked in 1 file(s).
