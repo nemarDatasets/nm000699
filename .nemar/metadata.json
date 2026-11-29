@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) dataset on the development of inhibitory control from infancy to early childhood. It contains recordings from 61 children at about 3.5 years of age, collected during a blocked Early Childhood Inhibitory Touchscreen Task (ECITT) over prefrontal and intraparietal regions. The data extend earlier work on the neural correlates of response inhibition in 10-month-old infants. They are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded with a Gowerlabs NTS system at 780 and 850 nm, sampled at 10 Hz. 32 optodes formed 46 channels over bilateral prefrontal cortex and the intraparietal sulcus region, with a 25 mm source-detector distance and short-separation channels. Children performed the blocked control/experimental ECITT. Caregivers gave written informed consent.",
+  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) recordings from 61 children at about 3.5 years of age performing the Early Childhood Inhibitory Touchscreen Task (ECITT), a blocked control/experimental response-inhibition paradigm. Data were acquired with a Gowerlabs NTS system (780/850 nm, 46 channels over prefrontal and intraparietal regions) and extend earlier work on the neural correlates of inhibitory control in 10-month-old infants. This BIDS-NIRS copy converts the Homer .nirs files from the OSF release into SNIRF.",
+  "methods_description": "fNIRS was recorded at 10 Hz with a Gowerlabs NTS system using 780 and 850 nm wavelengths. The cap held 32 optodes forming 46 channels (25 mm source-detector distance, plus 2 short-separation channels) over bilateral prefrontal cortex and intraparietal sulcus regions. Children performed the blocked Early Childhood Inhibitory Touchscreen Task (ECITT). Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,15 +32,12 @@
       "term": "child development"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "early childhood"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "longitudinal study"
     }
   ],
   "related_identifiers": [
@@ -84,8 +81,7 @@
     ".sps",
     ".tsv",
     ".txt",
-    ".xlsx",
     ".yml"
   ],
-  "source_hash": "58e1fe14503cc49f963a4e7e51793ea6e5f02b7a6088b3ed3705b912fb458480"
+  "source_hash": "3312fcfa41b12ea069748ba1397caae18e7986da3f45161131bb7de73443665d"
 }
