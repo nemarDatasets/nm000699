@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) dataset on the development of inhibitory control from infancy to early childhood. It contains 61 valid recordings from 3½-year-old children performing the Early Childhood Inhibitory Touchscreen Task (ECITT), with a blocked control/experimental design. Channels cover bilateral prefrontal cortex and intraparietal sulcus, and the recordings follow up an earlier study of response inhibition in 10-month-old infants.",
-  "methods_description": "fNIRS was recorded with a Gowerlabs NTS system at 10 Hz using 780 and 850 nm wavelengths. 32 optodes formed 46 channels over prefrontal and intraparietal regions, with a 25 mm source-detector distance and short-separation channels. Children performed the blocked ECITT. Original Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering or resampling.",
+  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) dataset on the development of inhibitory control from infancy to early childhood. It contains recordings from 61 children at about 3.5 years of age, collected during a blocked Early Childhood Inhibitory Touchscreen Task (ECITT) over prefrontal and intraparietal regions. The data extend earlier work on the neural correlates of response inhibition in 10-month-old infants. They are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS was recorded with a Gowerlabs NTS system at 780 and 850 nm, sampled at 10 Hz. 32 optodes formed 46 channels over bilateral prefrontal cortex and the intraparietal sulcus region, with a 25 mm source-detector distance and short-separation channels. Children performed the blocked control/experimental ECITT. Caregivers gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,12 +32,15 @@
       "term": "child development"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "longitudinal study"
+      "term": "early childhood"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
