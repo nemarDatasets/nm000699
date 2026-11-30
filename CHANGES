@@ -1,3 +1,11 @@
+1.0.15 2026-11-30
+  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
+  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-11-29
   - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_n7zyx/ChannelLabels.xlsx (1 sheet); sourcedata/osf_n7zyx/Data/ECITT Blocked (Session 2) - Valid Data (N=100).xlsx (1 sheet); sourcedata/osf_n7zyx/Data/ECITT Longitudinal Data (10m, 16m, 42m).xlsx (1 sheet).
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
