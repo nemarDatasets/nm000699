@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 children at about 3.5 years of age, collected as part of a longitudinal study of inhibitory control development from infancy to early childhood. Children performed the Early Childhood Inhibitory Touchscreen Task (ECITT) in a blocked control/experimental design while hemodynamic activity was recorded over prefrontal and intraparietal regions. The data are provided in BIDS-NIRS format (SNIRF) and were converted from a public OSF release.",
-  "methods_description": "fNIRS was recorded with a Gowerlabs NTS system at 10 Hz using 780 and 850 nm wavelengths. 32 optodes formed 46 channels over bilateral prefrontal cortex and the intraparietal sulcus region. Children completed the blocked Early Childhood Inhibitory Touchscreen Task. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 children aged about 3.5 years, collected as part of a longitudinal study of inhibitory control development from infancy to early childhood. Children performed the Early Childhood Inhibitory Touchscreen Task (ECITT), which alternates blocks of control and experimental trials, while hemodynamic activity was recorded over bilateral prefrontal and intraparietal regions. The data are provided in BIDS-NIRS format as SNIRF files with raw continuous-wave intensity at 780 and 850 nm.",
+  "methods_description": "fNIRS was recorded with a Gowerlabs NTS system at 10 Hz and wavelengths of 780 and 850 nm. 16 sources and 16 detectors formed 46 channels over prefrontal cortex and intraparietal sulcus regions. Children completed a blocked touchscreen inhibitory control task (ECITT). Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,9 @@
       "term": "child development"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "longitudinal study"
@@ -81,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9c29c6b374957873b7b102d27092150d304da546983073709845398122802764"
+  "source_hash": "1e5fae8668b66c2cc7383fe96b963e5c8fed7303b928041a4a542fa1552203f8"
 }
