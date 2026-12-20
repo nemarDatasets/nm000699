@@ -1,8 +1,8 @@
 # Review packet: osf_n7zyx
 
 - cid: osf:n7zyx | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 6.21 | census participants 61
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_n7zyx/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
+- BIDS tree: work-fnirs-bids/osf_n7zyx/bids
+- converter snapshot: code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
 - dataset config: none (template defaults)
 
 ## Gate report

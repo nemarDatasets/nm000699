@@ -20,6 +20,7 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 ## Contents of this copy
 
 - Recordings converted: 61 of 61 selected (nirs files in the release); subjects: 61; total duration: 6.212 h.
+- Sessions: one recording session per subject; recordings: 61 SNIRF files; each recording has 92 channels and a 10 Hz sampling rate (5,612 channel rows total).
 - fNIRS recording files found by the census, by format: {'nirs': 61}. Only the nirs files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'png': 152, 'mp3': 27, 'mp4': 8, 'm': 6, 'xlsx': 3, 'docx': 2, 'sps': 2, 'pdf': 1, 'jpg': 1, 'fig': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): unknown.
@@ -50,7 +51,16 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 - 1080 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Condition labels found by the census: blockStart_48mn_bv; blockStart_48mn_ct; blockStart_48mn_ex.
 
-## Source data, code and quality checks (version 1.0.1)
+## Directory layout
+
+- `sub-*/nirs/`: 61 converted SNIRF recordings with one channels, events, optodes, coordinates, and NIRS sidecar set per subject.
+- `participants.tsv` and `participants.json`: the 61 pseudonymous participant records.
+- `sourcedata/osf_n7zyx/`: screened source release files, including text scripts and tables.
+- `code/`: conversion, processing, quality-control, review, and provenance text files.
+- `derivatives/fnirs-montage/`: the checked fNIRS montage derivative.
+- `sourcedata/paper/`: the plain-text open-access paper copy and its license.
+
+## Source data, code and quality checks (version 1.0.16)
 
 - sourcedata/osf_n7zyx/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (images, documents and editor debris removed; spreadsheets converted to .tsv text; removed documents replaced by plain-text copies) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.

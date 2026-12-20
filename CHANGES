@@ -1,3 +1,7 @@
+1.0.16	2026-12-20
+  - Sanitized code-only personal contact addresses and absolute machine paths; replaced internal worker/lane wording and stale metadata references with project-neutral or relative text.
+  - Confirmed the six sourcedata .m and .sps files contain no identifying information.
+
 1.0.15 2026-12-12
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.

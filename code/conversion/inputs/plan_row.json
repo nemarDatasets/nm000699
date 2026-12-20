@@ -13,6 +13,6 @@
  "size_gb": "0.19",
  "n_files": "204",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/n7zyx",
+ "local_path": "sourcedata/osf_n7zyx",
  "title": " Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study"
 }

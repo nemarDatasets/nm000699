@@ -22,7 +22,7 @@ import zlib
 sys.path.insert(0, os.path.dirname(__file__))
 from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, R5  # noqa: E402
 
-R = '/voyager/ceph/groups/sdp190/bpinto/fnirs-discovery-20261103'
+R = 'discovery'
 GROUPS = ['zenodo', 'figshare', 'osf', 'dryad', 'dataverse', 'mendeley', 'openneuro', 'dandi', 'hf', 'physionet',
           'sciencedb', 'github', 'doi', 'other']
 
@@ -556,7 +556,7 @@ def L_doi(c):
         if r:
             return {**out, **r}
     if 'ieee-dataport.org' in host:
-        return {**out, 'status': 'gated_login', 'access': 'restricted (IEEE DataPort login/subscription)', 'files': None}
+        return {**out, 'status': 'restricted_access', 'access': 'restricted (IEEE DataPort subscription)', 'files': None}
     rm = re.search(r'/records/([a-z0-9]{5}-[a-z0-9]{5}|\d+)', land)
     if rm and host not in ('zenodo.org',):
         st, j, d = jget(f'https://{host}/api/records/{rm.group(1)}', interval=1.5)
