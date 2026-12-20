@@ -1,7 +1,7 @@
 # Plain text of the paper: Abigail Fiske (first author) (2025). Inhibitory control development from infancy to early childhood: A longitudinal fNIRS study. Developmental Cognitive Neuroscience. https://doi.org/10.1016/j.dcn.2025.101557
 # Source of this copy: https://pmc-oa-opendata.s3.amazonaws.com/PMC11997363.1/PMC11997363.1.pdf (publishedVersion (PMC)), retrieved 2026-11-08T15:35:04Z; source sha256 6c4c40e273b1cb167a289e58b4dfd4ba1c21178b378ace99ece13c1140a8790a.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by PDF text extraction (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

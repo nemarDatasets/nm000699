@@ -27,7 +27,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/n7zyx"
+      "URL": "https://osf.io/n7zyx",
+      "Version": "2025-02-14"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.dcn.2025.101557).",
@@ -37,5 +38,5 @@
   "Funding": [
     "UK Research and Innovation Medical Research Council, MR/N008626/2"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

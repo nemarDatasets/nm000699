@@ -1,4 +1,4 @@
-1.0.16	2026-12-20
+1.0.17	2026-12-20
   - Sanitized code-only personal contact addresses and absolute machine paths; replaced internal worker/lane wording and stale metadata references with project-neutral or relative text.
   - Confirmed the six sourcedata .m and .sps files contain no identifying information.
 
