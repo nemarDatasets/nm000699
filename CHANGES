@@ -1,3 +1,5 @@
+1.0.19	2026-12-21	- Cleaned internal tool identifiers from fsaverage montage metadata and normalized LICENSE formatting.
+
 1.0.18	2026-12-21
   - Removed internal infrastructure names, personal contacts and machine paths from code and metadata; recordings were untouched.
   - Screen note: 61/61 SNIRFs read clean; the four .m and two .sps scripts under sourcedata/osf_n7zyx/Scripts/ were manually verified to contain no identifying information or machine paths. Their denied_reason is unsupported automatic screening for those formats.
