@@ -2,7 +2,7 @@
 
 - cid: osf:n7zyx | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 6.21 | census participants 61
 - BIDS tree: work-fnirs-bids/osf_n7zyx/bids
-- converter snapshot: code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
+- converter snapshot: code/4efc8a880f/scripts/nirs_converter (commit 4efc8a880f)
 - dataset config: none (template defaults)
 
 ## Gate report
@@ -114,10 +114,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "nirs_converter converter (public-converter-agent, scripts/nirs_converter)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/redacted_account/public-converter-agent/tree/fnirs-bids/scripts/nirs_converter",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR dataset copy"
     }
   ],
   "SourceDatasets": [
@@ -208,7 +208,7 @@ sub-p061
 ```
 # Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 

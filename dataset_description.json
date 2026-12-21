@@ -19,7 +19,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "nirs_converter converter (public-converter-agent, scripts/nirs_converter)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/nemarDatasets/nm000699/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -38,5 +38,5 @@
   "Funding": [
     "UK Research and Innovation Medical Research Council, MR/N008626/2"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

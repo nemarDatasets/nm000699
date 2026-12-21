@@ -1,7 +1,7 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
 Usage (inside a batch conversion job):
-  python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
+  python -m nirs_converter.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
 Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
@@ -34,7 +34,7 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = 'data/fnirs500'
+R5 = 'data/nirs_batch'
 R6 = 'work/fnirs-bids'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
@@ -189,7 +189,7 @@ class Labeler:
 
 
 def census_subject_fn():
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fnirs500'))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'nirs_batch'))
     try:
         from census import subject_from_path
         return lambda p: subject_from_path(p)[0]
