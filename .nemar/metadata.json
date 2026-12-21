@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 children at about 3.5 years of age, collected to study the development of inhibitory control. Children performed a blocked touchscreen response-inhibition task (the Early Childhood Inhibitory Touchscreen Task) while activity over prefrontal and intraparietal regions was recorded. It is part of a longitudinal series that began with 10-month-old infants. The data are converted to BIDS-NIRS (SNIRF format).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Gowerlabs NTS system at 780 and 850 nm and 10 Hz. The montage had 32 optodes forming 46 channels over the prefrontal cortex and intraparietal sulcus. Children completed blocked control and experimental conditions of the Early Childhood Inhibitory Touchscreen Task. Of 100 children who contributed fNIRS data, 61 recordings were valid.",
+  "description": "Longitudinal functional near-infrared spectroscopy (fNIRS) dataset investigating the neural correlates of inhibitory control in early childhood, extending earlier work in 10-month-old infants. It contains 61 valid recordings from 3.5-year-old children performing a blocked touchscreen inhibitory control task, with 46 channels over prefrontal cortex and intraparietal sulcus. Data were converted to BIDS-NIRS (SNIRF format) from the original OSF release.",
+  "methods_description": "fNIRS recorded with a Gowerlabs NTS system at 10 Hz using 780 and 850 nm wavelengths, with 16 sources and 16 detectors forming 46 channels over prefrontal cortex and intraparietal sulcus. Children completed the Early Childhood Inhibitory Touchscreen Task (ECITT) in a blocked control/experimental design. Of 100 children contributing fNIRS data, 61 valid datasets were included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,16 +29,22 @@
       "term": "response inhibition"
     },
     {
-      "term": "child development"
-    },
-    {
       "term": "early childhood"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Child Development",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002657"
     },
     {
-      "term": "longitudinal study"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -85,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f33043768c346b1171154daa8e3c112ffa34a9677b6aa80efcdf8d83e34ef09a"
+  "source_hash": "731f9a6cbea72d6113ae03d54e99681fe3c6ee6acc1a827ceacc111948a1edad"
 }
