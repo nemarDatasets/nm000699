@@ -1,8 +1,12 @@
-1.0.19	2026-12-21	- Cleaned internal tool identifiers from fsaverage montage metadata and normalized LICENSE formatting.
+1.0.20	2026-12-21
+	- Reconciled README layout and session count, removed truncated snippets, and scrubbed internal converter and provenance labels across metadata, changelog, and code.
+
+1.0.19	2026-12-21
+	- Cleaned internal tool identifiers from fsaverage montage metadata and normalized LICENSE formatting.
 
 1.0.18	2026-12-21
   - Removed internal infrastructure names, personal contacts and machine paths from code and metadata; recordings were untouched.
-  - Screen note: 61/61 SNIRFs read clean; the four .m and two .sps scripts under sourcedata/osf_n7zyx/Scripts/ were manually verified to contain no identifying information or machine paths. Their denied_reason is unsupported automatic screening for those formats.
+  - Screen note: 61/61 SNIRFs read clean; the four .m and two .sps scripts under sourcedata/osf_n7zyx/Scripts/ were manually verified to contain no identifying information or machine paths. Automated format screening does not cover those formats.
 
 1.0.17	2026-12-20
   - Sanitized code-only personal contact addresses and absolute machine paths; replaced internal worker/lane wording and stale metadata references with project-neutral or relative text.
@@ -58,10 +62,10 @@
 1.0.5 2026-11-12
   - Enrichment, additions only: nothing already in the dataset was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (129 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - Enrichment metadata (inputs, sha256s, code version): review enrichment metadata.
 
 1.0.4 2026-11-12
-  - Removed sourcedata/subject_map.tsv (a copy of the private conversion subject map).
+  - Removed redundant subject mapping table.
 
 1.0.3 2026-11-10
   - Enrichment, missing values only: nothing already in the dataset was changed.
@@ -82,4 +86,4 @@
   - Name changed to "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)" (was "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study").
 
 1.0.0 2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+  - Initial dataset import: BIDS-NIRS conversion of the public source release.

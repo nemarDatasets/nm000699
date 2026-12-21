@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id osf_n7zyx --source "$ROOT/sourcedata/osf_n7zyx" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "nirs_converter/configs/osf_n7zyx.json" --commit 4efc8a880f
+  --out "$OUT" --work "$WORK" --config "bids_nirs/configs/osf_n7zyx.json" --commit 4efc8a880f

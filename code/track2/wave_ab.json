@@ -27,5 +27,5 @@
    "units_na": 5612
   }
  },
- "written_by": "nirs_converter.track2 build-ab (NEMAR dataset copy enrichment, Track 2 waves A+B)"
+ "written_by": "bids_nirs.enrichment_pass build-ab (dataset release copy enrichment, post-conversion enrichment waves A+B)"
 }

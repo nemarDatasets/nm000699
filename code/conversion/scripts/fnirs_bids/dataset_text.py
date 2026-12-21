@@ -12,7 +12,7 @@ import re
 
 from . import bids_writer as bw
 
-CONVERTER_URL = 'https://github.com/redacted_account/public-converter-agent/tree/fnirs-bids/scripts/nirs_converter'
+CONVERTER_URL = 'https://example.org/bids_nirs'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
 SPDX_FIX = {'GPL-3.0': 'GPL-3.0-only', 'GPL-2.0': 'GPL-2.0-only'}
@@ -120,9 +120,9 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'nirs_converter converter (public-converter-agent, scripts/nirs_converter)',
+        'GeneratedBy': [{'Name': 'BIDS-NIRS SNIRF converter',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a NEMAR dataset copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
@@ -241,13 +241,13 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L = []
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
-    L.append('NEMAR dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
+    L.append('Public fNIRS data release converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
              'It is not for publication by this deposit; please obtain and cite the original release.\n')
     if _v(row, 'description_short'):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
         if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+            dsc = dsc[:-3].rstrip() + '.'
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")

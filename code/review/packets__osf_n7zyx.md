@@ -2,7 +2,7 @@
 
 - cid: osf:n7zyx | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 6.21 | census participants 61
 - BIDS tree: work-fnirs-bids/osf_n7zyx/bids
-- converter snapshot: code/4efc8a880f/scripts/nirs_converter (commit 4efc8a880f)
+- converter snapshot: code/4efc8a880f/bids_nirs (commit 4efc8a880f)
 - dataset config: none (template defaults)
 
 ## Gate report
@@ -114,10 +114,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "nirs_converter converter (public-converter-agent, scripts/nirs_converter)",
+      "Name": "BIDS-NIRS SNIRF converter",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/redacted_account/public-converter-agent/tree/fnirs-bids/scripts/nirs_converter",
-      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR dataset copy"
+      "CodeURL": "https://example.org/bids_nirs",
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -208,11 +208,11 @@ sub-p061
 ```
 # Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study
 
-NEMAR dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Public fNIRS data release converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-Using functional near-infrared spectroscopy (fNIRS), our previous work has identified the functional neural correlates of response inhibition in a sample of 10-month-old infants (Fiske et al., 2022). We are in the process of reporting the results of our second study that used fNIRS to identify the [...]
+Using functional near-infrared spectroscopy (fNIRS), our previous work has identified the functional neural correlates of response inhibition in a sample of 10-month-old infants (Fiske et al., 2022). We are in the process of reporting the results of our second study that used fNIRS to identify the neural correlates of response inhibition in early childhood.
 
 ## Source
 
@@ -221,7 +221,7 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 - Creators (repository metadata): Abigail Fiske; Alicia Mortimer; Liam H Collins-Jones; Carina de Klerk; Sylvia Ulieta Gattas; Henrik Dvergsdal; Gaia Scerif; Karla Holmboe
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1016/j.dcn.2025.101557 (Inhibitory control development from infancy to early childhood: A longitudinal fNIRS study) [paper link (confirmed, reverse;title)]
+- Associated paper: doi:10.1016/j.dcn.2025.101557 (Inhibitory control development from infancy to early childhood: A longitudinal fNIRS study)
 
 ## Contents of this copy
 

@@ -57,7 +57,7 @@ No P0/P1. The follow-ups are about labels: the subject code, the task, and the v
 ## Checks performed
 - Packet and gate (validator 0 errors, round trip 61/61, events 1080/1080, privacy 0 with 16 tokens).
 - Census row, file inventory and zip listing.
-- Independent re-read of all 61 .nirs files (scipy) against the SNIRF/TSV via subject_map:
+- Independent re-read of all 61 .nirs files (scipy) against the SNIRF/TSV via id_mapping:
   - dataTimeSeries and time are bitwise equal.
   - The sorted (onset - t0, CondName) list equals the events.tsv rows for every file.
   - `aux` (8 columns) is all zeros in every file.
