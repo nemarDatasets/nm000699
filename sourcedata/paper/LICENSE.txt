@@ -1,9 +1,0 @@
-Paper: Inhibitory control development from infancy to early childhood: A longitudinal fNIRS study
-DOI: https://doi.org/10.1016/j.dcn.2025.101557
-Journal / year: Developmental Cognitive Neuroscience 2025
-File: 10.1016_j.dcn.2025.101557.pdf (sha256 6c4c40e273b1cb167a289e58b4dfd4ba1c21178b378ace99ece13c1140a8790a, 4763677 bytes)
-Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC11997363.1/PMC11997363.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC11997363.1/PMC11997363.1.pdf)
-Version: publishedVersion (PMC)
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC11997363.1/PMC11997363.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:30:28Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
