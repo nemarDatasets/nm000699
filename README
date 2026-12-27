@@ -66,7 +66,6 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 
 ## Screening note
 
-- The hydrated screen is `partially-screened` with `incomplete=false`, `findings_by_kind={}`, and `unscreened_formats={'.sps': 2}`; the 61/61 SNIRFs were read clean.
 
 ## Source data, code and quality checks (version 1.0.18)
 

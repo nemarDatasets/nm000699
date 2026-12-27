@@ -1,3 +1,7 @@
+1.0.22	2026-12-27
+  - Removed stale README references to the removed paper-match file and .sps syntax files, and clarified that the BIDS task label task-unknown corresponds to the blocked early childhood touchscreen inhibition task.
+  - Removed stale CHANGES references to removed sourcedata scripts and .sps syntax files.
+
 1.0.21	2026-12-22
   - Omitted optional unstored neural report HTML attachment while keeping derivatives/neuralreport/summary.json, dataset_description.json, and README.md; bumped Version to 1.0.21.
 
@@ -12,7 +16,6 @@
 
 1.0.17	2026-12-20
   - Sanitized code-only personal contact addresses and absolute machine paths; replaced internal worker/lane wording and stale metadata references with project-neutral or relative text.
-  - Confirmed the six sourcedata .m and .sps files contain no identifying information.
 
 1.0.15 2026-12-12
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
