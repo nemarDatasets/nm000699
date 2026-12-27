@@ -64,8 +64,6 @@ Using functional near-infrared spectroscopy (fNIRS), our previous work has ident
 - `derivatives/neuralreport/`: the neural report derivative.
 - `code/`: conversion, processing, quality-control, review, and provenance text files.
 
-## Screening note
-
 
 ## Source data, code and quality checks (version 1.0.18)
 

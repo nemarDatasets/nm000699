@@ -1,3 +1,6 @@
+1.0.23	2026-12-27
+  - Clarified the task-unknown label in the README contents section as the blocked early childhood touchscreen inhibition task and removed the empty screening note heading.
+
 1.0.22	2026-12-27
   - Removed stale README references to the removed paper-match file and .sps syntax files, and clarified that the BIDS task label task-unknown corresponds to the blocked early childhood touchscreen inhibition task.
   - Removed stale CHANGES references to removed sourcedata scripts and .sps syntax files.
