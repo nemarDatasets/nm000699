@@ -1,3 +1,6 @@
+1.0.24	2026-12-27
+  - Replaced line 27 task placeholder in README with the blocked ECITT description (retaining BIDS label task-unknown for filename compatibility) and removed the MATCH.md pointer from README line 79.
+
 1.0.23	2026-12-27
   - Clarified the task-unknown label in the README contents section as the blocked early childhood touchscreen inhibition task and removed the empty screening note heading.
 
