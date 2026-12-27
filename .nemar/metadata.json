@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 children aged about 3.5 years, collected to identify the neural correlates of response inhibition in early childhood. Children performed a blocked Early Childhood Inhibitory Touchscreen Task (ECITT) with control and experimental blocks. Recordings cover bilateral prefrontal and intraparietal regions. The data extend earlier work on inhibitory control in 10-month-old infants and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS data were recorded with a Gowerlabs NTS system at 10 Hz using 780 and 850 nm wavelengths. The cap held 16 sources and 16 detectors forming 46 channels, plus short-separation channels, over bilateral prefrontal cortex and the intraparietal sulcus region. Source-detector distance was 25 mm. Children completed the ECITT in control and experimental blocks. Original Homer .nirs files were converted to SNIRF 1.1.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 children at approximately 3.5 years of age, collected to identify the neural correlates of response inhibition in early childhood. Children performed a blocked Early Childhood Inhibitory Touchscreen Task (ECITT) with control and experimental blocks, with probes covering bilateral prefrontal cortex and intraparietal sulcus regions. The data extend earlier work on response inhibition in 10-month-old infants and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS data were recorded with a Gowerlabs NTS system at 10 Hz using 780 and 850 nm wavelengths. The montage had 16 sources and 16 detectors forming 46 channels (92 channel rows across both wavelengths) over prefrontal and intraparietal regions, plus short-separation channels. Children performed the blocked ECITT with control and experimental conditions. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,17 +32,15 @@
       "term": "early childhood"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "longitudinal"
+    },
+    {
+      "term": "prefrontal cortex"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "longitudinal development"
     }
   ],
   "related_identifiers": [
@@ -77,6 +75,7 @@
     "173 MB (62 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -86,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ab69f3fdee8ebf42d785c2ae3ba51fe855c455b38c1d7b677669d3a46796babd"
+  "source_hash": "f2602cbebfd46c8607df4ac2ac94a3838f1168a061ca2752c38c7280597464ff"
 }
