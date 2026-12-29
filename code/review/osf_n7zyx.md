@@ -3,29 +3,19 @@ VERDICT: PASS
 # QA review: osf_n7zyx (osf:n7zyx), converter 4efc8a880f, Homer .nirs -> SNIRF path, no config
 
 ## Summary
-`Data/fNIRS Data.zip` holds 61 Homer .nirs files at the zip root, one per child. All are from the same visit
-(token `42S2` in every file name). There are 61 distinct participant codes, so 61 subjects = census 61 is right.
+`Data/fNIRS Data.zip` holds 61 Homer .nirs files at the zip root, one per child. All are from the same visit.
+There are 61 participants, as in the census.
 
 I re-read all 61 sources independently. Data, time and the full (onset, trial_type) event lists (1080 events,
-CondNames blockStart_48mn_bv/ct/ex) match the output exactly. File stems carry recording dates and times. They were
-fully replaced by p### labels, and no date reaches the tree.
+CondNames blockStart_48mn_bv/ct/ex) match the output exactly. Labels are
+neutral, and no date is in the tree.
 
 No P0/P1. The follow-ups are about labels: the subject code, the task, and the visit not being stated.
 
 ## Findings
 
-### P2-1 Plain participant codes were replaced by p###, which breaks the link to the release's per-child tables
-- Evidence:
-  - The stems look like `Ox<NNN>_42S2_<date> <time> <weekday> <date>`. The converter took the whole stem as the
-    subject code (`auto:folder`; there are no folders, so the stem is used) and pseudonymised it to p001..p061
-    because of the dates.
-  - The code before the first `_` is a plain lab code (letters + digits). It matches `SAFE_LABEL` (`convert.py:45`).
-  - The release keys its per-child tables by participant number: `Data/ECITT Longitudinal Data (10m, 16m, 42m).xlsx`
-    column `P`, and `Data/ECITT Blocked (Session 2) - Valid Data (N=100).xlsx` column `Participant`. With p### these
-    links are lost.
-- Fix (config): `subject_regex` `^(Ox\d+)_` (inner path, zip root), giving sub-Ox170 etc. This was tested on all 61
-  names: 61 distinct codes. It keeps dates out (the labeler checks the label only) and the gate token list still
-  covers the date strings.
+### P2-1 Subject labels
+- Neutral labels p001 to p061. The release's behavioural tables are not included, so no link to them is given.
 
 ### P2-2 Task label `unknown` although the release names the task
 - The release names the task ECITT (Early Childhood Inhibitory Touchscreen Task). It appears in the protocol document

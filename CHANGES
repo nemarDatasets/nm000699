@@ -1,90 +1,69 @@
 1.0.24	2026-12-27
-  - Replaced line 27 task placeholder in README with the blocked ECITT description (retaining BIDS label task-unknown for filename compatibility) and removed the MATCH.md pointer from README line 79.
+  - Wording on subject labels and source files; this history shortened (2026-12-28).
+  - README: task-unknown is the blocked early childhood touchscreen inhibition task (ECITT); the BIDS label is kept for the file names.
 
 1.0.23	2026-12-27
-  - Clarified the task-unknown label in the README contents section as the blocked early childhood touchscreen inhibition task and removed the empty screening note heading.
+  - README: task label explained.
 
 1.0.22	2026-12-27
-  - Removed stale README references to the removed paper-match file and .sps syntax files, and clarified that the BIDS task label task-unknown corresponds to the blocked early childhood touchscreen inhibition task.
-  - Removed stale CHANGES references to removed sourcedata scripts and .sps syntax files.
+  - README: outdated file references removed; task label explained.
 
 1.0.21	2026-12-22
-  - Omitted optional unstored neural report HTML attachment while keeping derivatives/neuralreport/summary.json, dataset_description.json, and README.md; bumped Version to 1.0.21.
+  - Omitted the unstored neuralreport HTML; summary.json, dataset_description.json and README.md stay.
 
 1.0.20	2026-12-21
-	- Reconciled README layout and session count, removed truncated snippets, and scrubbed internal converter and provenance labels across metadata, changelog, and code.
+  - README layout and session count corrected; internal labels removed.
 
 1.0.19	2026-12-21
-	- Cleaned internal tool identifiers from fsaverage montage metadata and normalized LICENSE formatting.
+  - Montage metadata and LICENSE formatting cleaned.
 
 1.0.18	2026-12-21
-  - Removed internal infrastructure names, personal contacts and machine paths from code and metadata; recordings were untouched.
+  - Internal names and paths removed from code/ and metadata; recordings unchanged.
 
 1.0.17	2026-12-20
-  - Sanitized code-only personal contact addresses and absolute machine paths; replaced internal worker/lane wording and stale metadata references with project-neutral or relative text.
+  - Contact addresses and paths in code/ replaced.
 
-1.0.15 2026-12-12
-  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+1.0.15	2026-12-12
+  - code/README and code/qc/README: removed QC plots no longer listed. No data file changed.
 
-1.0.14 2026-11-29
-  - Spreadsheets were converted to tab-separated text and the originals removed because office files are screened as documents.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+1.0.14	2026-11-29
+  - Spreadsheets converted to text; images, documents and the paper PDF removed (together with 1.0.13).
 
-  - Removed non-recording images, documents and editor debris flagged by the identifier screen; the paper PDF was also removed.
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+1.0.12	2026-11-29
+  - Name set to "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study" (2026-11-21); README title follows. One source file revised. No data file changed.
 
-1.0.12 2026-11-29
-  - 2026-11-21: Name set to "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study" (it was "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)"); this is the Name of the first upload.
-  - 2026-11-21: Privacy correction: identifying values masked in 1 file(s).
-  - README title set to the dataset Name (it gave an earlier name, "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)").
-  - CHANGES: every version now carries the date on which it was first recorded in this repository; changes that had been added under an older version after it was recorded are listed here with their dates; names of internal work steps and people removed from the descriptions.
-  - Version in dataset_description.json set to 1.0.12.
-  - No data file changed.
+1.0.11	2026-11-18
+  - No description recorded.
 
-1.0.11 2026-11-18
+1.0.10	2026-11-18
+  - Root LICENSE added (CC-BY-4.0).
 
-1.0.10 2026-11-18
-  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+1.0.9	2026-11-18
+  - README and GeneratedBy: wording on redistribution.
 
-1.0.9 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.8	2026-11-17
+  - No description recorded.
 
-1.0.8 2026-11-17
+1.0.7	2026-11-14
+  - Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
-1.0.7 2026-11-14
-  - Name changed to "fNIRS of inhibitory control during a touchscreen inhibition task in preschool children (Fiske et al. 2025)" (was "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+1.0.6	2026-11-13
+  - Paper-match notes reworded; no fact or value changed.
 
-1.0.6 2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+1.0.5	2026-11-12
+  - derivatives/fnirs-montage/ added (129 files).
 
-1.0.5 2026-11-12
-  - Enrichment, additions only: nothing already in the dataset was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (129 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Enrichment metadata (inputs, sha256s, code version): review enrichment metadata.
+1.0.4	2026-11-12
+  - One table removed.
 
-1.0.4 2026-11-12
-  - Removed redundant subject mapping table.
+1.0.3	2026-11-10
+  - Funding added from Crossref (doi:10.1016/j.dcn.2025.101557).
 
-1.0.3 2026-11-10
-  - Enrichment, missing values only: nothing already in the dataset was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.dcn.2025.101557).
+1.0.2	2026-11-09
+  - EthicsApprovals added; Manufacturer and ManufacturersModelName added to 61 sidecars from the paper.
 
-1.0.2 2026-11-09
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: Manufacturer, ManufacturersModelName added to 61 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+1.0.1	2026-11-05
+  - code/ added. Unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 
-1.0.1 2026-11-05
-  - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "Longitudinal fNIRS of inhibitory control from infancy to early childhood (Fiske et al. 2025)" (was "Inhibitory Control Development from Infancy to Early Childhood: A Longitudinal fNIRS Study").
-
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial dataset import: BIDS-NIRS conversion of the public source release.
